@@ -1,0 +1,4 @@
+rank,opportunity,baseline_margin_pct,target_margin_pct,sales_base,estimated_profit_uplift,assumption
+1,South Region Margin Improvement,34.282292047253684,35.98931285706798,164220.0,2803.2695738770362,South reaches North observed margin
+2,March Margin Improvement,33.38829600778968,35.131206538008136,154050.0,2684.9536718015365,March reaches overall observed margin
+3,Office Category Improvement,33.80118670886076,34.80118670886076,176960.0,1769.6,Office margin improves by 1 percentage point
